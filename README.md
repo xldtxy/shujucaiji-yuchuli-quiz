@@ -1,5 +1,9 @@
 # 数据采集与预处理 · 期末刷题网站
 
+## 在线访问
+
+https://xldtxy.github.io/shujucaiji-yuchuli-quiz/
+
 ## 怎么打开
 
 - 双击 `index.html`，或者双击 `打开刷题网站.bat`。
